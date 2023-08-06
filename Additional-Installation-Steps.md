@@ -1,7 +1,7 @@
 Due to current limitations in the `minichlink` programming software,
 additional steps are required to make the WCH-LinkE programmer work for programming.
 
-This can change soon, but for now, the following steps are required:
+This limitation could be fixed soon, but for now, the following steps are required:
 
 ### Driver Replacement
 
